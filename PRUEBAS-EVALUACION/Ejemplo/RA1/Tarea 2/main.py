@@ -6,7 +6,7 @@ print(f"Tipo Entero: {type(entero)}")
 print(f"Tipo Decimal: {type(decimal)}")
 print(f"Tipo Texto: {type(texto)}")
 
-esEntero = type(entero) == int
+esEntero = type(entero) is int
 print(esEntero)
 
 esDecimal = type(decimal) == float
